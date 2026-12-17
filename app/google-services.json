@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "262295257640",
+    "project_id": "praktikum14-245f1",
+    "storage_bucket": "praktikum14-245f1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:262295257640:android:9e0430b6a94c3510d7ab1d",
+        "android_client_info": {
+          "package_name": "com.example.pertemuan14"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDAAft_ReHa_NwDQ_Hx-OY_SnLUI_PVRJA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
